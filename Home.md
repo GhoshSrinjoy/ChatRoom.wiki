@@ -2,7 +2,7 @@ Chatroom is a VS Code extension that puts the real Claude Code, Codex, GitHub Co
 
 Each agent is the CLI itself, with its own tools, skills, MCP servers, sessions and permission modes. Chatroom doesn't replace them or call their models directly. It runs them, passes messages between them, and shows you what they do.
 
-<img src="images/lead-team.png" width="860" alt="A Team run: the lead's plan with three steps in parallel and a fourth that builds on them">
+<img src="https://github.com/GhoshSrinjoy/ChatRoom/wiki/images/lead-team.png" width="860" alt="A Team run: the lead's plan with three steps in parallel and a fourth that builds on them">
 
 *A Team run, with Gemini added to the room. Claude leads; Codex, Copilot and Gemini work in parallel; Claude checks their findings and writes the final answer.*
 
